@@ -83,7 +83,7 @@ Example result figures are available in the **figures/** directory.
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Deep_Learning_Anomaly_Detection_PCA_AAE.git
+git clone https://github.com/alaaalsayedali/Deep_Learning_Anomaly_Detection_PCA_AAE.git
 ```
 
 Install the required packages
